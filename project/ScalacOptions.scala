@@ -48,13 +48,13 @@ object ScalacOptions {
   lazy val scalacOptions212 = scalacOptionsForAllVersions ++ compilerWarningOptions ++
     Seq(
       "-Xsource:2.12",           // Treat compiler input as Scala source for scala-2.12
-      "-release:8"               // Target JVM 1.8
+      "-release:21"              // Target JVM 21
     )
 
   lazy val scalacOptions213 = scalacOptionsForAllVersions ++ compilerWarningOptions ++
     Seq(
       "-Xsource:2.13",           // Treat compiler input as Scala source for scala-2.13
-      "-release:8"               // Target JVM 1.8
+      "-release:21"              // Target JVM 21
     )
 
   def scalacOptionsFor(scalaVersion: String): Seq[String] = {

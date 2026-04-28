@@ -30,7 +30,7 @@ ThisBuild / crossScalaVersions := Seq(scala211, scala212, scala213)
 
 ThisBuild / Test / javaOptions += "-Xmx2G"
 
-ThisBuild / javacOptions ++= Seq("-source", "1.8", "-target", "1.8")
+ThisBuild / javacOptions ++= Seq("--release", "21")
 
 ThisBuild / scalacOptions := scalacOptionsFor(scalaVersion.value)
 
